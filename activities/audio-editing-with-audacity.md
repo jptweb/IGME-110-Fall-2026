@@ -5,8 +5,8 @@
 Turn four badly recorded clips into one clean monologue.
 
 Each clip has a different problem: one is too quiet, one is too loud, one has a flubbed line, and
-one rushes the ending. You fix each one, line them up, mix them into a single track, and export
-it three ways. These are the same fixes your Project 4 voiceover will probably need.
+one rushes the ending. You fix each one, line them up, and export the result as one file in
+three formats. These are the same fixes your Project 4 voiceover will probably need.
 
 > **Start here: watch the tutorial.** If you haven't used Audacity before, watch
 > [this 15 minute Audacity tutorial](https://www.youtube.com/watch?v=YUULn71_G74) first. The
@@ -16,8 +16,8 @@ it three ways. These are the same fixes your Project 4 voiceover will probably n
 
 **In this page:** [Get set up](#get-set-up) · [Part 1: too quiet](#part-1-too-quiet) ·
 [Part 2: too loud](#part-2-too-loud) · [Part 3: a flubbed line](#part-3-a-flubbed-line) ·
-[Part 4: a rushed ending](#part-4-a-rushed-ending) · [Mix it](#mix-it) ·
-[Export three ways](#export-three-ways) · [What to hand in](#what-to-hand-in) ·
+[Part 4: a rushed ending](#part-4-a-rushed-ending) ·
+[Mix and export](#mix-and-export) · [What to hand in](#what-to-hand-in) ·
 [AI Expectations](#ai-expectations)
 
 ---
@@ -40,6 +40,11 @@ speakers.
 
 All four tracks start at zero, so if you press play now you hear everyone talking at once. To
 work on one track, click **Solo** on it. That mutes every other track. A muted track turns gray.
+
+**Every effect on this page is in the Effect menu at the top of the screen.** Each track also has
+an Effects button, but that opens Realtime Effects, a shorter list that only changes playback.
+The volume slider on each track works the same way: it changes how loud the track plays, not the
+recording, so the waveform doesn't change.
 
 ## Part 1: too quiet
 
@@ -95,20 +100,14 @@ dramatic pause between them.
 
 Play all four from the start. It should sound like one person saying one speech.
 
-## Mix it
+## Mix and export
 
-Now combine the four tracks into one.
+You don't need a separate mix step. When you export, Audacity mixes all your tracks into one file,
+and the four tracks in your project stay as they are. (Audacity 4 doesn't have a mix command yet.
+It's in the Tracks menu but grayed out.)
 
-Select all four tracks, then **Tracks, Mix, Mix and Render to New Track**. You get a fifth track
-with everything in it, and the four originals stay where they are.
-
-⚠️ Pick **Mix and Render to New Track**, not plain **Mix and Render**. The plain one replaces the
-four originals, and you need them in the project file you hand in.
-
-## Export three ways
-
-**Before you export, mute the four original tracks.** Otherwise they get mixed in with your new
-track and every word plays twice.
+**Before you export, turn off Solo and Mute on every track.** Export only includes what you'd hear
+if you pressed play, so a track left on Solo means your file has just that one clip.
 
 Then **File, Export Audio** three times, changing the **Format** each time:
 
@@ -118,6 +117,9 @@ Then **File, Export Audio** three times, changing the **Format** each time:
 | MP3 | `yourlastname.mp3` |
 | Ogg Vorbis | `yourlastname.ogg` |
 
+**On Audacity 3 and already made a fifth track with Mix and Render?** That's fine. Mute the four
+originals before you export, or every word plays twice.
+
 Listen to all three after you export them. Then look at their sizes in your file browser. On
 Thursday we said uncompressed video is enormous, and the same is true for audio.
 
@@ -125,9 +127,8 @@ Thursday we said uncompressed video is enormous, and the same is true for audio.
 
 On myCourses, four files:
 
-- **`yourlastname.aup3`**, your Audacity project, with the four original tracks and your mixed
-  track. Save it, then **close Audacity before you upload it**. An open project can upload
-  incomplete.
+- **`yourlastname.aup3`**, your Audacity project, with your four fixed tracks lined up. Save it,
+  then **close Audacity before you upload it**. An open project can upload incomplete.
 - **`yourlastname.wav`**
 - **`yourlastname.mp3`**
 - **`yourlastname.ogg`**
