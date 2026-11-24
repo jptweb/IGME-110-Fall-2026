@@ -894,7 +894,7 @@
       "week": 14,
       "dates": "Nov 23–27",
       "theme": "Digital Media",
-      "status": "provisional",
+      "status": "built",
       "days": {
         "tue": "Audio editing with Audacity, and time to finish Video Production",
         "thu": null
@@ -905,6 +905,12 @@
           "item": "Activity: Video Production",
           "date": "Tue Nov 24",
           "type": "activity",
+          "url": null
+        },
+        {
+          "item": "P3: Peer Eval & Reflection",
+          "date": "Sun Nov 29",
+          "type": "project",
           "url": null
         },
         {
@@ -922,7 +928,7 @@
           "day": "tue",
           "graded": true,
           "dropbox": true,
-          "status": "stub"
+          "status": "ready"
         }
       ]
     },
