@@ -971,6 +971,24 @@
       "slides_url": null,
       "due": [
         {
+          "item": "SG: Presentation Skills (makeup or extra credit)",
+          "date": "Mon Dec 7",
+          "type": "study-guide",
+          "url": null
+        },
+        {
+          "item": "Activity: Record Your Pitch (makeup or extra credit)",
+          "date": "Mon Dec 7",
+          "type": "activity",
+          "url": null
+        },
+        {
+          "item": "Activity: GitHub Pages & HTML (makeup or extra credit)",
+          "date": "Mon Dec 7",
+          "type": "activity",
+          "url": null
+        },
+        {
           "item": "P4: Final Video",
           "date": "Fri Dec 11",
           "type": "project",
