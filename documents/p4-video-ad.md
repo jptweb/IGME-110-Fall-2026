@@ -272,11 +272,11 @@ nothing.
 
 | Section | Showcase on Zoom |
 |---|---|
-| 01 | Friday, December 11, 1:30 to 4:00 PM |
-| 07 | Tuesday, December 15, 1:30 to 4:00 PM |
+| 01 | Friday, December 11, 1:30 to 3:00 PM |
+| 07 | Tuesday, December 15, 1:30 to 3:00 PM |
 
-To get the bonus you need all three: sign up before the deadline, show up, and present your video.
-Missing any one of them means no bonus.
+To get the bonus you need all three: sign up before the deadline, be on the call at 1:30 and stay
+until the last video, and present your video. Missing any one of them means no bonus.
 
 **Sign up by Thursday, December 10.** The signup link and the Zoom link go up in myCourses.
 
