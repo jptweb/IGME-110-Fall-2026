@@ -17,10 +17,12 @@
 
 ## II. Section Info
 
-| Section | Time | Location |
-|:--------|:-----|:---------|
-| 01 | Tue Thu 02:00 PM - 03:15 PM | GOL 2000 |
-| 07 | Tue Thu 03:30 PM - 04:45 PM | GOL 2000 |
+| Section | Time | Location | Final exam slot (Zoom showcase) |
+|:--------|:-----|:---------|:---------|
+| 01 | Tue Thu 02:00 PM - 03:15 PM | GOL 2000 | Fri Dec 11, 01:30 PM - 04:00 PM |
+| 07 | Tue Thu 03:30 PM - 04:45 PM | GOL 2000 | Tue Dec 15, 01:30 PM - 04:00 PM |
+
+**There is no final exam in this course.** Each section's final exam slot is an optional Video Showcase on Zoom, worth up to 4 bonus points on Project 4. If you skip it, you lose nothing. Details are on the [Project 4 page](p4-video-ad.md#the-video-showcase-optional).
 
 ---
 

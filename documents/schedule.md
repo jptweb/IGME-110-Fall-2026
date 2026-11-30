@@ -96,9 +96,10 @@ building all semester.
 
 **P4 Final Video is due Friday, December 11.**
 
-There's also an optional video showcase on Zoom during the finals period, worth up to 4 bonus
-points on Project 4. Signing up is how you get in, and the signup closes December 11. Details are
-on the [Project 4 page](p4-video-ad.md#the-video-showcase-optional).
+There's no final exam. Each section's exam slot is an optional video showcase on Zoom, worth up to
+4 bonus points on Project 4: Section 01 on Friday, December 11, and Section 07 on Tuesday,
+December 15, both 1:30 to 4:00 PM. Signing up is how you get in, and the signup closes Thursday,
+December 10. Details are on the [Project 4 page](p4-video-ad.md#the-video-showcase-optional).
 
 ---
 

@@ -266,13 +266,23 @@ isn't, the reflection covers its three parts, the finalized storyboard is attach
 
 ## The Video Showcase (optional)
 
-There's an **optional showcase during finals week**, on Zoom, worth **up to 4 bonus points** on
-Project 4. Your video is already submitted by then, so this costs you no extra production work.
+There's no final exam in this course. Instead, each section's final exam slot is an **optional
+video showcase on Zoom**, worth **up to 4 bonus points** on Project 4. If you skip it, you lose
+nothing.
+
+| Section | Showcase on Zoom |
+|---|---|
+| 01 | Friday, December 11, 1:30 to 4:00 PM |
+| 07 | Tuesday, December 15, 1:30 to 4:00 PM |
 
 To get the bonus you need all three: sign up before the deadline, show up, and present your video.
 Missing any one of them means no bonus.
 
-**Sign up by Friday, December 11.** The signup link and the exact time go up in myCourses.
+**Sign up by Thursday, December 10.** The signup link and the Zoom link go up in myCourses.
+
+Section 01, your showcase is on the same day the Final Video is due. That's fine. Show the latest
+version you have, then submit your final by 11:59 PM that night like everyone else. Section 07, your
+video is already in by then, so this costs you no extra production work.
 
 ---
 
