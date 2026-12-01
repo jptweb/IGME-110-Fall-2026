@@ -230,15 +230,19 @@ does not.
    | Option | How | Note |
    |---|---|---|
    | **Open captions** | Text overlays burned into the video in your editor | Most control over timing and look |
-   | **Caption file** | Export a separate `.srt` and hand it in alongside the `.mp4` | Viewers can toggle it off |
+   | **Caption file** | Export a separate caption file and hand it in alongside the `.mp4`. `.srt` is most common; `.vtt` and `.sbv` are fine too | Viewers can toggle it off. It needs timestamps: a plain transcript doesn't count |
    | **YouTube** | Upload unlisted to your `@g.rit.edu` account, let YouTube auto-caption, then correct every error by hand | Easiest if your editor can't caption. Steps below |
 
    **The YouTube route, step by step.** Upload your finished video as **Unlisted** (not Private, or I
    can't watch it), using your RIT account rather than a personal one. In YouTube Studio, open
    Subtitles, edit the automatic captions until every line is right, and publish them. Auto-captions
    are good and not perfect, and obvious uncorrected errors cost points. On this route the `.mp4` you
-   hand in doesn't need captions in it, because I check them on YouTube. YouTube Studio can also
-   download your fixed captions as an `.srt`; hand that in and it counts as the caption file route.
+   hand in doesn't need captions in it, because I check them on YouTube.
+
+   You can also download your fixed captions from YouTube Studio and hand them in as a caption file.
+   **Make at least one edit to the captions first.** An untouched automatic track downloads as a plain
+   `.txt` transcript with no timing, and that doesn't count as captions. After an edit, the download
+   is an `.sbv` caption file, which is fine.
 
    **Hand in the `.mp4` no matter which route you pick.**
 
@@ -256,7 +260,7 @@ On myCourses:
 
 - The **`.mp4`**, 60 to 90 seconds. Required no matter which caption route you took.
 - **Your captions**, depending on your route. Open captions are already in the `.mp4`. Caption file:
-  hand in the `.srt`. YouTube: paste the unlisted link in the comments field on your submission, with
+  hand in the `.srt` (or `.vtt` or `.sbv`). YouTube: paste the unlisted link in the comments field on your submission, with
   your corrected captions published on the video.
 - The **reflection document**, `.docx` or `.pdf`, with the finalized storyboard as an appendix
 - A **screenshot of your editing timeline**
