@@ -231,11 +231,16 @@ does not.
    |---|---|---|
    | **Open captions** | Text overlays burned into the video in your editor | Most control over timing and look |
    | **Caption file** | Export a separate `.srt` and hand it in alongside the `.mp4` | Viewers can toggle it off |
-   | **YouTube** | Upload unlisted to your `@g.rit.edu` account, let YouTube auto-caption, then correct every error by hand | Read the warning below |
+   | **YouTube** | Upload unlisted to your `@g.rit.edu` account, let YouTube auto-caption, then correct every error by hand | Easiest if your editor can't caption. Steps below |
 
-   If you take the YouTube route, the captions still have to be **correct**. Auto-captions are good
-   and not perfect, and obvious uncorrected errors cost points. Fix them in YouTube Studio under
-   Subtitles. **Hand in the `.mp4` either way.** Use your RIT account rather than a personal one.
+   **The YouTube route, step by step.** Upload your finished video as **Unlisted** (not Private, or I
+   can't watch it), using your RIT account rather than a personal one. In YouTube Studio, open
+   Subtitles, edit the automatic captions until every line is right, and publish them. Auto-captions
+   are good and not perfect, and obvious uncorrected errors cost points. On this route the `.mp4` you
+   hand in doesn't need captions in it, because I check them on YouTube. YouTube Studio can also
+   download your fixed captions as an `.srt`; hand that in and it counts as the caption file route.
+
+   **Hand in the `.mp4` no matter which route you pick.**
 
    [Open vs. closed captions, and how to edit them](https://www.youtube.com/watch?v=DTf_ucW7h8w)
 
@@ -250,8 +255,9 @@ does not.
 On myCourses:
 
 - The **`.mp4`**, 60 to 90 seconds. Required no matter which caption route you took.
-- Your **`.srt` file**, if you went that way. If you used YouTube, paste the unlisted link in the
-  comments field on your submission instead.
+- **Your captions**, depending on your route. Open captions are already in the `.mp4`. Caption file:
+  hand in the `.srt`. YouTube: paste the unlisted link in the comments field on your submission, with
+  your corrected captions published on the video.
 - The **reflection document**, `.docx` or `.pdf`, with the finalized storyboard as an appendix
 - A **screenshot of your editing timeline**
 
